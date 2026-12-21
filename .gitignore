@@ -1,4 +1,7 @@
-storage/
+# Ignore generated database files, not Python source code
+storage/*.db
+storage/*.sqlite3
+storage/*.sqlite
 .env
 .streamlit/secrets.toml
 __pycache__/
